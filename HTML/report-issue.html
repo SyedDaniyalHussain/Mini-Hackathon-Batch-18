@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Report Issue | MaintainIQ</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/forms.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>MaintainIQ</h2>
+
+<p>AI Maintenance</p>
+
+</div>
+
+<ul>
+
+<li>
+<a href="index.html"><i class="fa fa-house"></i> Dashboard</a>
+</li>
+
+<li>
+<a href="assets.html"><i class="fa fa-box"></i> Assets</a>
+</li>
+
+<li class="active">
+<a href="report-issue.html"><i class="fa fa-bug"></i> Report Issue</a>
+</li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<nav class="navbar">
+
+<div>
+
+<h1>Report Issue</h1>
+
+<p>Create a maintenance request</p>
+
+</div>
+
+</nav>
+
+<div class="form-container">
+
+<form id="issueForm">
+
+<div class="form-group">
+
+<label>Issue Title</label>
+
+<input
+type="text"
+id="title"
+class="form-control"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label>Priority</label>
+
+<select
+id="priority"
+class="form-control">
+
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+<option>Critical</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Category</label>
+
+<select
+id="category"
+class="form-control">
+
+<option>Electrical</option>
+<option>Mechanical</option>
+<option>Networking</option>
+<option>Software</option>
+<option>Hardware</option>
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Reporter Name</label>
+
+<input
+type="text"
+id="reporter"
+class="form-control"
+required>
+
+</div>
+
+<div class="form-group" style="grid-column:1/-1;">
+
+<label>Description</label>
+
+<textarea
+id="description"
+class="form-control"
+required></textarea>
+
+</div>
+
+<div class="form-group" style="grid-column:1/-1;">
+
+<button
+type="button"
+class="btn btn-warning"
+id="aiBtn">
+
+<i class="fa-solid fa-robot"></i>
+
+Generate AI Suggestion
+
+</button>
+
+</div>
+
+<div
+id="aiSuggestion"
+style="display:none;
+grid-column:1/-1;
+background:#EEF4FF;
+padding:20px;
+border-radius:12px;">
+
+<h3>AI Suggestion</h3>
+
+<p id="aiResult"></p>
+
+</div>
+
+<button
+type="submit"
+class="btn btn-primary">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Submit Issue
+
+</button>
+
+</form>
+
+</div>
+
+</main>
+
+<script src="../JavaScript/report-issue.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaintainIQ Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>MaintainIQ</h2>
+
+            <p>AI Maintenance</p>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+
+                <a href="index.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="assets.html">
+
+                    <i class="fa-solid fa-box"></i>
+
+                    Assets
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="issues.html">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    Issues
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="maintenance.html">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                    Maintenance
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="history.html">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    History
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="add-asset.html">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add Asset
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Navbar -->
+
+        <nav class="navbar">
+
+            <div>
+
+                <h1>Dashboard</h1>
+
+                <p>Welcome Back Admin</p>
+
+            </div>
+
+            <div class="nav-right">
+
+                <button class="notification">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span>3</span>
+
+                </button>
+
+                <img src="https://i.pravatar.cc/100" alt="">
+
+            </div>
+
+        </nav>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-box"></i>
+
+                <h2 id="assetCount">05</h2>
+
+                <p>Total Assets</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h2 id="issueCount">02</h2>
+
+                <p>Open Issues</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h2>18</h2>
+
+                <p>Resolved</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <h2>09</h2>
+
+                <p>Maintenance Due</p>
+
+            </div>
+
+        </section>
+
+        <!-- Dashboard Grid -->
+
+        <section class="dashboard-grid">
+
+            <!-- Recent Assets -->
+
+            <div class="table-box">
+
+                <div class="title">
+
+                    <h2>Recent Assets</h2>
+
+                </div>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Asset</th>
+
+                            <th>Location</th>
+
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="assetTable">
+
+                        <tr>
+
+                            <td>Projector 01</td>
+
+                            <td>Lab 1</td>
+
+                            <td><span class="status operational">Operational</span></td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Printer</td>
+
+                            <td>Office</td>
+
+                            <td><span class="status maintenance">Maintenance</span></td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>AC Unit</td>
+
+                            <td>Room 12</td>
+
+                            <td><span class="status issue">Issue Reported</span></td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Recent Activity -->
+
+            <div class="activity">
+
+                <div class="title">
+
+                    <h2>Recent Activities</h2>
+
+                </div>
+
+                <ul>
+
+                    <li>
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        Projector repaired successfully
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                        New Asset Added
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-wrench"></i>
+
+                        Maintenance Started
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-qrcode"></i>
+
+                        QR Code Generated
+
+                    </li>
+
+                    <li>
+
+                        <i class="fa-solid fa-file-circle-plus"></i>
+
+                        New Issue Reported
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+
+        <section class="quick-actions">
+
+            <div class="action">
+
+                <a href="add-asset.html">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    <h3>Add Asset</h3>
+
+                </a>
+
+            </div>
+
+            <div class="action">
+
+                <a href="assets.html">
+
+                    <i class="fa-solid fa-qrcode"></i>
+
+                    <h3>Generate QR</h3>
+
+                </a>
+
+            </div>
+
+            <div class="action">
+
+                <a href="issues.html">
+
+                    <i class="fa-solid fa-bug"></i>
+
+                    <h3>View Issues</h3>
+
+                </a>
+
+            </div>
+
+            <div class="action">
+
+                <a href="maintenance.html">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                    <h3>Maintenance</h3>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../JavaScript/app.js"></script>
+
+</body>
+
+</html>

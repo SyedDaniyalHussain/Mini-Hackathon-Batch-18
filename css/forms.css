@@ -1,0 +1,131 @@
+/* ===================================
+        Form Page Styling
+=================================== */
+
+.form-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.form-container form{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.form-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#1E293B;
+
+}
+
+.form-control{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    border:1px solid #D1D5DB;
+
+    border-radius:12px;
+
+    outline:none;
+
+    transition:.3s;
+
+    font-size:15px;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.form-control:focus{
+
+    border-color:#2563EB;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+
+}
+
+textarea.form-control{
+
+    resize:none;
+
+    min-height:120px;
+
+}
+
+.form-container button{
+
+    grid-column:1/-1;
+
+    margin-top:10px;
+
+    padding:15px;
+
+    font-size:16px;
+
+}
+
+.form-container button i{
+
+    margin-right:8px;
+
+}
+
+/* ===================================
+        Card Header
+=================================== */
+
+.navbar{
+
+    margin-bottom:30px;
+
+}
+
+/* ===================================
+        Responsive
+=================================== */
+
+@media(max-width:768px){
+
+.form-container{
+
+padding:20px;
+
+}
+
+.form-container form{
+
+grid-template-columns:1fr;
+
+}
+
+}

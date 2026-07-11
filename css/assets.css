@@ -1,0 +1,297 @@
+/* ===================================
+        Assets Page
+=================================== */
+
+.search-filter{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.search-filter select{
+
+    padding:14px 18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    box-shadow:var(--shadow);
+
+    min-width:220px;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+/* ===================================
+        Asset Grid
+=================================== */
+
+.asset-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:25px;
+
+}
+
+/* ===================================
+        Asset Card
+=================================== */
+
+.asset-card{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow);
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.asset-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.asset-top{
+
+    height:170px;
+
+    background:linear-gradient(135deg,#2563EB,#14B8A6);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.asset-top i{
+
+    font-size:70px;
+
+    color:#fff;
+
+}
+
+.asset-body{
+
+    padding:22px;
+
+}
+
+.asset-body h3{
+
+    margin-bottom:8px;
+
+}
+
+.asset-code{
+
+    color:gray;
+
+    margin-bottom:18px;
+
+}
+
+.asset-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:12px;
+
+    font-size:14px;
+
+}
+
+.asset-info span{
+
+    color:gray;
+
+}
+
+.asset-status{
+
+    margin:18px 0;
+
+}
+
+.asset-actions{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:10px;
+
+}
+
+.asset-actions button{
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    color:#fff;
+
+}
+
+.view-btn{
+
+    background:#2563EB;
+
+}
+
+.edit-btn{
+
+    background:#14B8A6;
+
+}
+
+.qr-btn{
+
+    background:#F59E0B;
+
+}
+
+.delete-btn{
+
+    background:#EF4444;
+
+}
+
+.asset-actions button:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ===================================
+        Empty State
+=================================== */
+
+.no-assets{
+
+    grid-column:1/-1;
+
+    text-align:center;
+
+    background:#fff;
+
+    padding:60px;
+
+    border-radius:16px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.no-assets i{
+
+    font-size:70px;
+
+    color:#CBD5E1;
+
+    margin-bottom:20px;
+
+}
+
+.no-assets h2{
+
+    margin-bottom:10px;
+
+}
+
+.no-assets p{
+
+    color:gray;
+
+}
+
+/* ===================================
+        Responsive
+=================================== */
+
+@media(max-width:768px){
+
+.search-filter{
+
+flex-direction:column;
+
+align-items:stretch;
+
+}
+
+.search-filter select{
+
+width:100%;
+
+}
+
+.asset-actions{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:500px){
+
+.asset-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.asset-top{
+
+height:140px;
+
+}
+
+.asset-top i{
+
+font-size:55px;
+
+}
+
+.asset-body{
+
+padding:18px;
+
+}
+
+}

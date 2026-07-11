@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Public Asset Information</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+.public-card{
+
+max-width:700px;
+
+margin:60px auto;
+
+background:white;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.public-card h1{
+
+margin-bottom:15px;
+
+color:#2563EB;
+
+}
+
+.public-card p{
+
+margin:15px 0;
+
+font-size:17px;
+
+}
+
+.status{
+
+display:inline-block;
+
+margin-top:10px;
+
+}
+
+.logo{
+
+text-align:center;
+
+margin-bottom:30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="public-card">
+
+<div class="logo">
+
+<h1>MaintainIQ</h1>
+
+<p>Asset Verification Portal</p>
+
+</div>
+
+<h2 id="assetName"></h2>
+
+<p><strong>Asset Code :</strong> <span id="assetCode"></span></p>
+
+<p><strong>Category :</strong> <span id="assetCategory"></span></p>
+
+<p><strong>Location :</strong> <span id="assetLocation"></span></p>
+
+<p><strong>Assigned Technician :</strong> <span id="assetTech"></span></p>
+
+<p><strong>Current Status :</strong>
+
+<span id="assetStatus"></span>
+
+</p>
+
+<p><strong>Last Service :</strong>
+
+<span id="lastService"></span>
+
+</p>
+
+<p><strong>Next Service :</strong>
+
+<span id="nextService"></span>
+
+</p>
+
+</div>
+
+<script src="../JavaScript/public.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,289 @@
+/* ===================================
+        Dashboard Extra Styling
+=================================== */
+
+/* Gradient Cards */
+
+.card:nth-child(1){
+    border-left:6px solid #2563EB;
+}
+
+.card:nth-child(2){
+    border-left:6px solid #EF4444;
+}
+
+.card:nth-child(3){
+    border-left:6px solid #22C55E;
+}
+
+.card:nth-child(4){
+    border-left:6px solid #F59E0B;
+}
+
+.card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:120px;
+
+    height:120px;
+
+    background:rgba(37,99,235,.05);
+
+    border-radius:50%;
+
+    right:-40px;
+
+    top:-40px;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.12);
+
+}
+
+/* ===================================
+        Navbar
+=================================== */
+
+.navbar{
+
+    background:#fff;
+
+    padding:20px 30px;
+
+    border-radius:16px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.05);
+
+}
+
+/* ===================================
+        Table
+=================================== */
+
+.table-box{
+
+    transition:.3s;
+
+}
+
+.table-box:hover{
+
+    transform:translateY(-4px);
+
+}
+
+table tbody tr{
+
+    transition:.3s;
+
+}
+
+table tbody tr:hover{
+
+    background:#EEF4FF;
+
+}
+
+table td{
+
+    vertical-align:middle;
+
+}
+
+/* ===================================
+        Activity
+=================================== */
+
+.activity{
+
+    transition:.3s;
+
+}
+
+.activity:hover{
+
+    transform:translateY(-4px);
+
+}
+
+.activity li{
+
+    padding:12px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.activity li:hover{
+
+    background:#F8FAFC;
+
+    padding-left:20px;
+
+}
+
+/* ===================================
+      Quick Action Cards
+=================================== */
+
+.action{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.action::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:150px;
+
+    height:150px;
+
+    background:rgba(37,99,235,.05);
+
+    border-radius:50%;
+
+    right:-60px;
+
+    bottom:-60px;
+
+}
+
+.action:hover{
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+.action:hover i{
+
+    color:#fff;
+
+}
+
+.action:hover h3{
+
+    color:#fff;
+
+}
+
+/* ===================================
+        Status Badges
+=================================== */
+
+.status{
+
+    display:inline-block;
+
+    min-width:120px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    letter-spacing:.3px;
+
+}
+
+/* ===================================
+      Card Numbers Animation
+=================================== */
+
+.card h2{
+
+    transition:.3s;
+
+}
+
+.card:hover h2{
+
+    transform:scale(1.1);
+
+}
+
+/* ===================================
+       Icons Animation
+=================================== */
+
+.card i{
+
+    transition:.4s;
+
+}
+
+.card:hover i{
+
+    transform:rotate(12deg) scale(1.2);
+
+}
+
+/* ===================================
+      Dashboard Heading
+=================================== */
+
+.navbar h1{
+
+    color:#1E293B;
+
+    font-weight:700;
+
+}
+
+.navbar p{
+
+    margin-top:5px;
+
+}
+
+/* ===================================
+        Mobile
+=================================== */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        padding:18px;
+
+    }
+
+    .card{
+
+        padding:20px;
+
+    }
+
+    .table-box{
+
+        overflow:auto;
+
+    }
+
+}
